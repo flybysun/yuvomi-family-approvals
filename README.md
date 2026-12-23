@@ -86,7 +86,7 @@ Falls die Aufgabenliste auf dem Handy nach einer Freigabe noch den alten Stand z
 
 ## English
 
-**Yuvomi Family Tasks** · [Project overview](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md#english) · [Daily Reset setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english)
+**Yuvomi Family Tasks** · [Project overview](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md#english) · [Daily Tasks Reload setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english)
 
 **Three children can see “Set the table”. One does the work. Who gets the points?**
 
@@ -102,7 +102,7 @@ Only the child who set the table. They check off the task in Yuvomi and you revi
 | Tidy your room | Several children, 3 points, Everyone and approval on | Each child gets a separate task and review. |
 | Pack your school bag | 0 points, approval on | Parents can confirm or request changes without changing the balance. |
 | Water the plants | One child, 1 point, approval off | Yuvomi credits the point immediately. No approval request is sent. |
-| Sweep the kitchen | Optional task on, 2 points | Anyone assigned can volunteer. [Daily Reset](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english) makes it available again tomorrow. |
+| Sweep the kitchen | Optional task on, 2 points | Anyone assigned can volunteer. [Daily Tasks Reload](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english) makes it available again tomorrow. |
 
 ### Try your first approval
 
