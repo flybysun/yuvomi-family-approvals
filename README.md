@@ -1,5 +1,7 @@
 # Familienfreigaben für Yuvomi
 
+**Familienaufgaben mit Yuvomi** · [Projektübersicht](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md) · [Tageswechsel und Eltern-Push einrichten](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md)
+
 **Drei Kinder sehen „Tisch decken“. Eines übernimmt die Aufgabe. Wer bekommt die Punkte?**
 
 Mit Familienfreigaben erhält genau das Kind die Punkte, das den Tisch gedeckt hat. Es hakt die Aufgabe in Yuvomi ab, du prüfst das Ergebnis und gibst die Punkte frei. Fehlen noch die Gläser, schickst du die Aufgabe mit einem kurzen Hinweis zurück. Die gesammelten Punkte können die Kinder für eure Prämien in Yuvomi einlösen.
