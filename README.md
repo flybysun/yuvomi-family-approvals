@@ -42,7 +42,7 @@ Das Punktefeld bleibt bei diesen Prüfaufgaben auf 0, damit Yuvomi beim Abhaken 
 
 **Im Yuvomi-Modul 2.3.0 enthalten** sind Aufgabenerstellung, getrennte Aufgaben pro Kind, Freigaben, Rückmeldungen und Punktebuchungen. Wer nur diese Funktionen braucht, kann direkt loslegen.
 
-**Zwei Zusatzfunktionen benötigen eine separate Home-Assistant-Integration.** Sie ist derzeit nicht öffentlich verfügbar und in diesem Repository nicht enthalten.
+**Zwei Zusatzfunktionen benötigen eine separate Home-Assistant-Integration.** Du findest das [Installationspaket für den Tageswechsel und Eltern-Push](https://github.com/flybysun/yuvomi-ha-tageswechsel) im eigenen Repository. Die [Schritt-für-Schritt-Anleitung](TAGESWECHSEL.md) erklärt, wie du die Geräte zuordnest.
 
 - **Freiwillige Tagesaufgaben** verschwinden nach dem Abhaken aus der offenen Liste. Ab 02:00 Uhr (Europe/Berlin) legt die Integration die nächste Aufgabe an. Offene Aufgaben werden auf heute verschoben. Ausgelassene Tage bringen keine Punkte. Ohne die Integration bleibt die automatische Neuanlage aus.
 - **Push für Eltern** informiert bis zu zwei Handys über passende Erledigungen mit Punkten. Jedes Gerät hat einen eigenen Schalter. Die Freigabe erfolgt weiterhin in Yuvomi.
