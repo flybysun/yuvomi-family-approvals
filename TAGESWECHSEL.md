@@ -12,6 +12,8 @@ Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbar
 
 **Du musst keine Namen, IDs oder Tokens in den Quellcode schreiben.** Nach dem Kopieren der Integration erledigst du die Einrichtung über zwei Dialoge in Home Assistant. Für den Tageswechsel brauchst du kein Handy.
 
+**Eigene Namen, Push-Texte oder ein Update?** Die [Dateiübersicht mit Beispielen](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/README.md#welche-dateien-muss-ich-ändern) zeigt, welche Zeilen ihr lokal ändern könnt. Für die normale Einrichtung reichen die beiden Dialoge. HACS, eine GitHub-Adresse in HA und das Yuvomi-Modul „Neu laden“ sind dafür nicht erforderlich.
+
 ### 1. In Yuvomi vorbereiten
 
 - Installiere und aktiviere [Familienfreigaben](README.md). Prüfe, dass die Kinder als Kinder geführt werden.
@@ -99,6 +101,8 @@ Gib eine neue Testaufgabe mit einem kurzen Hinweis zur Nachbesserung zurück. Pr
 Version 2.4.0 has two configurable phone slots. Daily resets and notifications have been tested with simulated data. A live Home Assistant test is still pending. Both the personalized and public versions use `ff_rollover`. Install only one at a time. Back up before switching, then reassign phones and switches and check any automations that use them.
 
 **No source edits are required.** After copying the integration, configure it in two Home Assistant dialogs. Daily Tasks Reload works without a phone. German labels below match the module’s interface.
+
+**Custom names, notification text or updates?** The [file guide with examples](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/README.md#which-files-do-i-need-to-edit) shows exactly which lines to change locally. For normal setup, use the two dialogs below. No HACS, GitHub URL in HA or Quick Reload module is required.
 
 ### 1. Prepare Yuvomi
 
