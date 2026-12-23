@@ -66,6 +66,14 @@ Die ersten beiden Zeilen müssen ganz oben stehen. Das native Punktefeld bleibt 
 3. Prüfe den Hinweis auf den aktivierten Handys. Gib in Yuvomi einmal frei und kontrolliere die einzelne Gutschrift. HA vergibt selbst keine Punkte.
 4. Kontrolliere am nächsten Morgen, dass genau eine offene Aufgabe für heute vorhanden ist. Bei einer zweiten, absichtlich ausgelassenen Aufgabe sollte nur das Datum vorgerückt sein.
 
+### Beide Nachrichtenwege testen
+
+Die HA-Schalter steuern die **Freigabeanfragen an die Eltern**. Die **Rückmeldung an das Kind** kommt unabhängig davon als Yuvomi-Kommentar mit @Erwähnung. Auf dem Kindergerät müssen Mitteilungen von Yuvomi und Benachrichtigungen für Erwähnungen erlaubt sein. Die HA-App ist dort nicht erforderlich.
+
+Gib eine neue Testaufgabe mit einem kurzen Hinweis zur Nachbesserung zurück. Prüfe auf dem Kindergerät den Kommentar und die Push-Nachricht. Lass das Kind die Aufgabe nach der Korrektur erneut abhaken. Gib die Punkte einmal frei und prüfe die Bestätigung mit Aufgabentitel und Punktzahl. Falls der Push fehlt, kontrolliere zuerst den Punkteverlauf und den eindeutigen Anzeigenamen des Kindes.
+
+[Beispielnachrichten ansehen](README.md#push-benachrichtigungen-für-eltern-und-kinder)
+
 ## Wenn etwas fehlt
 
 | Beobachtung | Zuerst prüfen |
