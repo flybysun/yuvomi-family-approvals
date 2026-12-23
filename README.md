@@ -26,6 +26,20 @@ Mit Familienfreigaben erhält genau das Kind die Punkte, das den Tisch gedeckt h
 
 **Tipp:** Unter **Hinweise** findest du Erledigungen, die das Modul nicht eindeutig zuordnen kann. Prüfe vor einer manuellen Gutschrift immer den Punkteverlauf.
 
+## Push-Benachrichtigungen für Eltern und Kinder
+
+| Wann? | Wer bekommt die Nachricht? | Beispiel |
+| --- | --- | --- |
+| Ein Kind hakt eine Punkteaufgabe mit Freigabe ab | Eltern über die Home Assistant Companion App | „Alex hat ‚Tisch decken‘ erledigt. Bitte 2 Punkte prüfen.“ |
+| Ein Elternteil gibt die Aufgabe zur Nachbesserung zurück | Das Kind über eine Erwähnung in Yuvomi | „@Alex, bitte nachbessern. Die Gläser fehlen noch.“ |
+| Ein Elternteil gibt die Punkte frei | Das Kind über eine Erwähnung in Yuvomi | „@Alex, du hast für ‚Tisch decken‘ 2 Punkte verdient! ⭐“ |
+
+**Für Eltern** prüft die HA-Integration neue Erledigungen der ausgewählten Kinder. Öffne die Anfrage, um die Aufgabe in Yuvomi zu prüfen. Jedes der beiden Handys hat einen eigenen Push-Schalter. Bei einer Prüfung ohne Punkte versendet die Integration keine Anfrage.
+
+**Für Kinder** schreibt das Modul Familienfreigaben einen Aufgabenkommentar mit persönlicher @Erwähnung. Damit daraus eine Push-Nachricht wird, müssen Yuvomi-Benachrichtigungen für Erwähnungen und die Mitteilungen auf dem Gerät erlaubt sein. Die Kinder brauchen dafür keine HA-App. Hinweise zur Nachbesserung finden sie auch unter **Rückmeldungen**.
+
+**Keine Nachricht trotz Gutschrift?** Prüfe zuerst den Punkteverlauf. Die Buchung bleibt gültig, auch wenn der Kommentar oder die Push-Zustellung fehlschlägt. Bei mehrdeutigem Anzeigenamen kann der Punktekommentar ausbleiben. Bitte keine zweite Gutschrift auslösen.
+
 ## Bestehende Aufgaben verwenden
 
 Am einfachsten legst du neue Aufgaben direkt in **Freigaben** an. Das Modul schreibt die passende Notiz für dich. Für eine vorhandene Aufgabe sperrst du die Bearbeitung, setzt das normale Yuvomi-Punktefeld auf **0** und ergänzt genau eine eigene Zeile in der Notiz.
