@@ -10,7 +10,7 @@ Für die erste Freigabe reicht ein Yuvomi-Modul. Die beiden anderen Bausteine er
 | Freiwillige Tagesaufgaben erneuern und Eltern per Push informieren | [Tageswechsel 2.4.0 einrichten](TAGESWECHSEL.md) | In Home Assistant |
 | Eine ältere Handyansicht aktualisieren | [Neu laden 1.1.0](https://github.com/flybysun/yuvomi-neu-laden) | Im Browser oder in der installierten Yuvomi-Web-App |
 
-> **Verfügbarkeit** · Beide Yuvomi-Module sind öffentlich. Die HA-Integration ist bisher nur privat verfügbar. Die Anleitung beschreibt die neutrale Variante für Haushalte, die das Paket erhalten haben. Ohne dieses Paket funktionieren Freigaben und „Neu laden“ unabhängig voneinander. Lass „Freiwillige Aufgabe“ für den automatischen Tageswechsel vorerst aus.
+> **Alle drei Bausteine sind öffentlich verfügbar.** Für Freigaben und „Neu laden“ genügt Yuvomi. Für freiwillige Tagesaufgaben und Eltern-Push installiere zusätzlich die [Home-Assistant-Integration](https://github.com/flybysun/yuvomi-ha-tageswechsel). Aktiviere freiwillige Tagesaufgaben erst nach der Einrichtung.
 
 ## Ein Abend mit allen drei Bausteinen
 
