@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 1,
+  "id": "familienfreigaben",
+  "name": "Freigaben",
+  "version": "2.3.0",
+  "description": "Aufgaben freigeben oder mit Hinweis zurückgeben.",
+  "entry": "index-2.3.0.js",
+  "style": "style-2.3.0.css",
+  "icon": "list-checks",
+  "accent": "#6C3AED",
+  "menu": {
+    "show": true,
+    "label": "Freigaben",
+    "icon": "list-checks",
+    "order": 100
+  },
+  "page": {
+    "composition": "reading",
+    "width": "reading",
+    "navigation": "standard",
+    "responsive": "standard"
+  },
+  "capabilities": {
+    "permissions": {
+      "module": {
+        "label": "Freigaben",
+        "icon": "list-checks"
+      },
+      "widgets": [
+        {
+          "id": "feedback",
+          "label": "Rückmeldungen"
+        }
+      ]
+    },
+    "widgets": [
+      {
+        "id": "feedback",
+        "label": "Rückmeldungen",
+        "entry": "index-2.3.0.js",
+        "icon": "message-circle",
+        "defaultSize": "1x1",
+        "defaultVisible": true
+      }
+    ]
+  }
+}
