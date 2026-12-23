@@ -2,7 +2,7 @@
 
 [Zur Projektübersicht](PROJEKT.md) · [Familienfreigaben](README.md) · [Neu laden](https://github.com/flybysun/yuvomi-neu-laden)
 
-Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbaren Handyplätzen. Das HA-Paket ist noch nicht öffentlich verfügbar. Die Anleitung allein installiert keine Integration. Die neutrale Variante wurde noch nicht in einem laufenden Home Assistant getestet.
+Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbaren Handyplätzen. Das [öffentliche HA-Repository](https://github.com/flybysun/yuvomi-ha-tageswechsel) enthält das Installationspaket. Die neutrale Variante wurde noch nicht in einem laufenden Home Assistant getestet.
 
 **Du musst keine Namen, IDs oder Tokens in den Quellcode schreiben.** Nach dem Kopieren der Integration erledigst du die Einrichtung über zwei Dialoge in Home Assistant. Für den Tageswechsel brauchst du kein Handy.
 
@@ -15,7 +15,7 @@ Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbar
 
 ## 2. Dateien in Home Assistant installieren
 
-1. Sichere Home Assistant und Yuvomi. Entpacke die neutrale ZIP-Datei, sofern du sie erhalten hast.
+1. Sichere Home Assistant und Yuvomi. Öffne [ff_rollover-2.4.0.zip](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/ff_rollover-2.4.0.zip), lade die Datei über den Download-Button herunter und entpacke sie.
 2. Kopiere den kompletten Ordner `custom_components/ff_rollover` einschließlich `translations` in den Ordner `custom_components` deiner HA-Konfiguration. Vom Konfigurationsordner aus muss die Datei unter `custom_components/ff_rollover/manifest.json` liegen. In HAOS ist das je nach Zugriff etwa `/config/custom_components/ff_rollover/manifest.json` oder `/homeassistant/custom_components/ff_rollover/manifest.json`.
 3. Starte **Home Assistant Core** neu. Öffne **Einstellungen → Geräte & Dienste → Integration hinzufügen** und suche nach **Familienfreigaben – Tageswechsel**.
 
