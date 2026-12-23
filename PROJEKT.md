@@ -55,14 +55,14 @@ Start with Family Approvals. Add either of the other components when you need it
 | Goal | Component | Runs in |
 | --- | --- | --- |
 | Review chores, request changes and reward the child who did the work | [Family Approvals 2.3.0](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/README.md#english) | Yuvomi |
-| Renew optional chores and notify parents | [Daily Reset 2.4.0](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english) | Home Assistant |
+| Renew optional chores and notify parents | [Daily Tasks Reload 2.4.0](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english) | Home Assistant |
 | Refresh an outdated view | [Quick Reload 1.1.0](https://github.com/flybysun/yuvomi-neu-laden/blob/main/README.md#english) | Browser or installed Yuvomi web app |
 
 All three components are public. Complete the [Home Assistant setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english) before enabling optional daily chores. Family Approvals and Quick Reload each work with Yuvomi alone.
 
 ### One evening with all three components
 
-1. **Offer a chore.** Under **Freigaben → + Aufgabe**, enter “Set the table”, select several children and assign two points. Leave **Jeder muss die Aufgabe erledigen** (Everyone) off. With Daily Reset configured, you can enable **Freiwillige Aufgabe** (optional task).
+1. **Offer a chore.** Under **Freigaben → + Aufgabe**, enter “Set the table”, select several children and assign two points. Leave **Jeder muss die Aufgabe erledigen** (Everyone) off. With Daily Tasks Reload configured, you can enable **Freiwillige Aufgabe** (optional task).
 2. **Check it off.** One child marks the shared chore complete in the regular Yuvomi task list. The points are still pending.
 3. **Notify parents.** Home Assistant checks new completions and sends a review request to each enabled phone. The request itself awards no points.
 4. **Review the work.** In **Freigaben → Zur Prüfung**, a parent can award two bonus points to the child or ask for changes. A Yuvomi @mention tells the child what to fix or how many points they earned. With notifications enabled, it also appears on their device. Check the credit under **Belohnungen → Punkte → Verlauf**.
@@ -84,6 +84,6 @@ All three components are public. Complete the [Home Assistant setup](https://git
 
 Yuvomi stores tasks, comments and points. Family Approvals writes rules into the task note and uses the signed-in parent’s account for reviews. Home Assistant uses a dedicated API token to read tasks and completions and update chores during the daily reset. Children need no HA account. Parents only need the Companion app for HA notifications.
 
-Install and update each Yuvomi module separately using its own repository URL. Start with a shared one-point test task without Daily Reset. Check the points history before adding [Home Assistant](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english).
+Install and update each Yuvomi module separately using its own repository URL. Start with a shared one-point test task without Daily Tasks Reload. Check the points history before adding [Home Assistant](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english).
 
 [Zurück zum deutschen Text](#deutsch) ↑
