@@ -14,9 +14,9 @@ Für die erste Freigabe reicht ein Yuvomi-Modul. Die beiden anderen Bausteine er
 | --- | --- | --- |
 | Aufgaben prüfen, zurückgeben und Punkte gezielt gutschreiben | [Familienfreigaben 2.3.0](README.md) | In Yuvomi |
 | Freiwillige Tagesaufgaben erneuern und Eltern per Push informieren | [Tageswechsel 2.4.0 einrichten](TAGESWECHSEL.md) | In Home Assistant |
-| Eine ältere Handyansicht aktualisieren | [Neu laden 1.1.0](https://github.com/flybysun/yuvomi-neu-laden) | Im Browser oder in der installierten Yuvomi-Web-App |
+| Eine ältere Handyansicht aktualisieren | [Neu laden 1.1.0](https://github.com/flybysun/yuvomi-quick-reload) | Im Browser oder in der installierten Yuvomi-Web-App |
 
-> **Alle drei Bausteine sind öffentlich verfügbar.** Für Freigaben und „Neu laden“ genügt Yuvomi. Für freiwillige Tagesaufgaben und Eltern-Push installiere zusätzlich die [Home-Assistant-Integration](https://github.com/flybysun/yuvomi-ha-tageswechsel). Aktiviere freiwillige Tagesaufgaben erst nach der Einrichtung.
+> **Alle drei Bausteine sind öffentlich verfügbar.** Für Freigaben und „Neu laden“ genügt Yuvomi. Für freiwillige Tagesaufgaben und Eltern-Push installiere zusätzlich die [Home-Assistant-Integration](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload). Aktiviere freiwillige Tagesaufgaben erst nach der Einrichtung.
 
 ### Ein Abend mit allen drei Bausteinen
 
@@ -54,11 +54,11 @@ Start with Family Approvals. Add either of the other components when you need it
 
 | Goal | Component | Runs in |
 | --- | --- | --- |
-| Review chores, request changes and reward the child who did the work | [Family Approvals 2.3.0](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/README.md#english) | Yuvomi |
-| Renew optional chores and notify parents | [Daily Tasks Reload 2.4.0](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english) | Home Assistant |
-| Refresh an outdated view | [Quick Reload 1.1.0](https://github.com/flybysun/yuvomi-neu-laden/blob/main/README.md#english) | Browser or installed Yuvomi web app |
+| Review chores, request changes and reward the child who did the work | [Family Approvals 2.3.0](https://github.com/flybysun/yuvomi-family-approvals/blob/main/README.md#english) | Yuvomi |
+| Renew optional chores and notify parents | [Daily Tasks Reload 2.4.0](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/README.md#english) | Home Assistant |
+| Refresh an outdated view | [Quick Reload 1.1.0](https://github.com/flybysun/yuvomi-quick-reload/blob/main/README.md#english) | Browser or installed Yuvomi web app |
 
-All three components are public. Complete the [Home Assistant setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english) before enabling optional daily chores. Family Approvals and Quick Reload each work with Yuvomi alone.
+All three components are public. Complete the [Home Assistant setup](https://github.com/flybysun/yuvomi-family-approvals/blob/main/TAGESWECHSEL.md#english) before enabling optional daily chores. Family Approvals and Quick Reload each work with Yuvomi alone.
 
 ### One evening with all three components
 
@@ -84,6 +84,6 @@ All three components are public. Complete the [Home Assistant setup](https://git
 
 Yuvomi stores tasks, comments and points. Family Approvals writes rules into the task note and uses the signed-in parent’s account for reviews. Home Assistant uses a dedicated API token to read tasks and completions and update chores during the daily reset. Children need no HA account. Parents only need the Companion app for HA notifications.
 
-Install and update each Yuvomi module separately using its own repository URL. Start with a shared one-point test task without Daily Tasks Reload. Check the points history before adding [Home Assistant](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english).
+Install and update each Yuvomi module separately using its own repository URL. Start with a shared one-point test task without Daily Tasks Reload. Check the points history before adding [Home Assistant](https://github.com/flybysun/yuvomi-family-approvals/blob/main/TAGESWECHSEL.md#english).
 
 [Zurück zum deutschen Text](#deutsch) ↑
