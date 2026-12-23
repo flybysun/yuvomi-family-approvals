@@ -6,9 +6,9 @@
 
 **Tageswechsel und Eltern-Push einrichten**
 
-[Zur Projektübersicht](PROJEKT.md) · [Familienfreigaben](README.md) · [Neu laden](https://github.com/flybysun/yuvomi-neu-laden)
+[Zur Projektübersicht](PROJEKT.md) · [Familienfreigaben](README.md) · [Neu laden](https://github.com/flybysun/yuvomi-quick-reload)
 
-Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbaren Handyplätzen. Das [öffentliche HA-Repository](https://github.com/flybysun/yuvomi-ha-tageswechsel) enthält das Installationspaket. Die neutrale Variante wurde noch nicht in einem laufenden Home Assistant getestet.
+Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbaren Handyplätzen. Das [öffentliche HA-Repository](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload) enthält das Installationspaket. Die neutrale Variante wurde noch nicht in einem laufenden Home Assistant getestet.
 
 **Du musst keine Namen, IDs oder Tokens in den Quellcode schreiben.** Nach dem Kopieren der Integration erledigst du die Einrichtung über zwei Dialoge in Home Assistant. Für den Tageswechsel brauchst du kein Handy.
 
@@ -21,7 +21,7 @@ Diese Anleitung gilt für die **neutrale Variante 2.4.0** mit zwei frei belegbar
 
 ### 2. Dateien in Home Assistant installieren
 
-1. Sichere Home Assistant und Yuvomi. Öffne [ff_rollover-2.4.0.zip](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/ff_rollover-2.4.0.zip), lade die Datei über den Download-Button herunter und entpacke sie.
+1. Sichere Home Assistant und Yuvomi. Öffne [ff_rollover-2.4.0.zip](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/ff_rollover-2.4.0.zip), lade die Datei über den Download-Button herunter und entpacke sie.
 2. Kopiere den kompletten Ordner `custom_components/ff_rollover` einschließlich `translations` in den Ordner `custom_components` deiner HA-Konfiguration. Vom Konfigurationsordner aus muss die Datei unter `custom_components/ff_rollover/manifest.json` liegen. In HAOS ist das je nach Zugriff etwa `/config/custom_components/ff_rollover/manifest.json` oder `/homeassistant/custom_components/ff_rollover/manifest.json`.
 3. Starte **Home Assistant Core** neu. Öffne **Einstellungen → Geräte & Dienste → Integration hinzufügen** und suche nach **Familienfreigaben – Tageswechsel**.
 
@@ -94,7 +94,7 @@ Gib eine neue Testaufgabe mit einem kurzen Hinweis zur Nachbesserung zurück. Pr
 
 ## English
 
-[Project overview](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md#english) · [Family Approvals](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/README.md#english) · [Quick Reload](https://github.com/flybysun/yuvomi-neu-laden/blob/main/README.md#english) · [HA package and file reference](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/README.md#english)
+[Project overview](https://github.com/flybysun/yuvomi-family-approvals/blob/main/PROJEKT.md#english) · [Family Approvals](https://github.com/flybysun/yuvomi-family-approvals/blob/main/README.md#english) · [Quick Reload](https://github.com/flybysun/yuvomi-quick-reload/blob/main/README.md#english) · [HA package and file reference](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/README.md#english)
 
 Version 2.4.0 has two configurable phone slots. Daily resets and notifications have been tested with simulated data. A live Home Assistant test is still pending. Both the personalized and public versions use `ff_rollover`. Install only one at a time. Back up before switching, then reassign phones and switches and check any automations that use them.
 
@@ -102,14 +102,14 @@ Version 2.4.0 has two configurable phone slots. Daily resets and notifications h
 
 ### 1. Prepare Yuvomi
 
-- Install and enable [Family Approvals](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/README.md#english). Verify that each child has the **Kind** role.
+- Install and enable [Family Approvals](https://github.com/flybysun/yuvomi-family-approvals/blob/main/README.md#english). Verify that each child has the **Kind** role.
 - Choose **one parent account** to create optional tasks and tasks that should trigger parent notifications. The integration supports one Yuvomi instance and one task creator. Both parents can receive alerts.
 - Sign into that account and open **Freigaben → Einstellungen und Notizvorlage**. Copy the number beside **Yuvomi-Kontonummer für den HA-Tageswechsel**. This identifies the parent in Yuvomi. A child ID, HA username or phone number will not work.
 - In the same account, create a dedicated Yuvomi API token with permission to **read and write tasks**. Keep it private and enter it only in the setup dialog.
 
 ### 2. Install the files in Home Assistant
 
-1. Back up Home Assistant and Yuvomi. Open [ff_rollover-2.4.0.zip](https://github.com/flybysun/yuvomi-ha-tageswechsel/blob/main/ff_rollover-2.4.0.zip), click Download and extract the archive. If you downloaded the whole repository, extract the ZIP inside it too.
+1. Back up Home Assistant and Yuvomi. Open [ff_rollover-2.4.0.zip](https://github.com/flybysun/yuvomi-ha-daily-tasks-reload/blob/main/ff_rollover-2.4.0.zip), click Download and extract the archive. If you downloaded the whole repository, extract the ZIP inside it too.
 2. Copy the complete `custom_components/ff_rollover` folder, including `translations`, into `custom_components` in your HA configuration directory. Verify that `custom_components/ff_rollover/manifest.json` exists there. Depending on how you access HAOS, the full path may be `/config/custom_components/ff_rollover/manifest.json` or `/homeassistant/custom_components/ff_rollover/manifest.json`.
 3. Restart **Home Assistant Core**. Go to **Settings → Devices & services → Add integration** and search for **Familienfreigaben – Tageswechsel**.
 
