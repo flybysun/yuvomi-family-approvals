@@ -1,4 +1,4 @@
-# Daily Reset and Parent Notifications · Setup Guide
+# Daily Tasks Reload and Parent Notifications · Setup Guide
 
 [For English, scroll down](#english) ↓
 
@@ -98,7 +98,7 @@ Gib eine neue Testaufgabe mit einem kurzen Hinweis zur Nachbesserung zurück. Pr
 
 Version 2.4.0 has two configurable phone slots. Daily resets and notifications have been tested with simulated data. A live Home Assistant test is still pending. Both the personalized and public versions use `ff_rollover`. Install only one at a time. Back up before switching, then reassign phones and switches and check any automations that use them.
 
-**No source edits are required.** After copying the integration, configure it in two Home Assistant dialogs. Daily Reset works without a phone. German labels below match the module’s interface.
+**No source edits are required.** After copying the integration, configure it in two Home Assistant dialogs. Daily Tasks Reload works without a phone. German labels below match the module’s interface.
 
 ### 1. Prepare Yuvomi
 
@@ -133,7 +133,7 @@ Open **Settings → Devices & services → Familienfreigaben – Tageswechsel**.
 | Elternteil 1 | Choose the first phone’s `mobile_app_` service. |
 | Elternteil 2 | Choose a different phone service or leave it at `—`. Each service can be selected once. |
 
-**Daily Reset only?** Enter the account number, leave the child list empty and both devices at `—`. For one phone, select at least one child and the first service. You can add the other phone later.
+**Daily Tasks Reload only?** Enter the account number, leave the child list empty and both devices at `—`. For one phone, select at least one child and the first service. You can add the other phone later.
 
 Connect the Home Assistant Companion app on each phone to this server and allow notifications. Under **Entities**, configured phones have separate switches named **Freigaben Push Elternteil 1** and **Freigaben Push Elternteil 2**. Both default to on. Anyone with access to both switches can change both. Lock screen previews may show the child’s name, task title and points.
 
